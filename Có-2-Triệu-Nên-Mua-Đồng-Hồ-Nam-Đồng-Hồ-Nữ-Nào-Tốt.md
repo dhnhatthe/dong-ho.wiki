@@ -210,4 +210,4 @@ Với uy tín hơn 20 năm trong ngành bán lẻ đồng hồ, Hải Triều lu
 
 _Trên tay mẫu đồng hồ nữ mã hiệu LTP-1208D-4BDF trong bài với giá chỉ 1.011.000_
 
-Hãy ghé thăm các showroom, trang web DongHoHiaTrieu.Com hoặc gọi điện thoại đến để đặt mua sản phẩm nhé bạn! Ngoài 5 mẫu trên, tại Hải Triều vẫn còn rất nhiều mẫu đồng hồ nam và [đồng hồ nữ](http://donghohaitrieu.com/danh-muc/dong-ho-nu) giá rẻ khác đang đợi bạn đến và khám phá!
+Hãy ghé thăm các showroom, trang web DongHoHiaTrieu.Com hoặc gọi điện thoại đến để đặt mua sản phẩm nhé bạn! Ngoài 5 mẫu trên, tại Hải Triều vẫn còn rất nhiều mẫu đồng hồ nam và _**[đồng hồ nữ](http://donghohaitrieu.com/danh-muc/dong-ho-nu)**_ giá rẻ khác đang đợi bạn đến và khám phá!
